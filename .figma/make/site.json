@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Browse and buy downloadable CNC and laser design files, compare machine compatibility and formats, and access purchased ZIP packages after payment.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
